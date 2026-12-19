@@ -1,0 +1,23 @@
+{
+  "rows": 22556,
+  "missing_cells": 0,
+  "duplicate_rows": 1,
+  "make_min_sample": 100,
+  "top_make": "Honda",
+  "top_make_share": 0.3141025641025641,
+  "engine_consumption_correlation": 0.8216050176245039,
+  "model_a": {
+    "R2": 0.6881704180949679,
+    "Adjusted_R2": 0.6881289366855268
+  },
+  "model_b": {
+    "R2": 0.8780135041410695,
+    "Adjusted_R2": 0.8773063360491337
+  },
+  "sklearn_test": {
+    "MAE": 0.9290943176366936,
+    "RMSE": 1.2444580382478037,
+    "R2": 0.8718939737208411
+  },
+  "n_model_rows": 22556
+}
