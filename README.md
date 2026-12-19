@@ -1,10 +1,10 @@
 # Vehicle fuel consumption regression
 
-This project analyzes vehicle specifications and estimates city fuel consumption in L/100 km. It compares a compact numeric regression with a richer model that also uses vehicle make, class, fuel, and transmission information. The goal is to understand which available specifications help explain fuel consumption and to measure prediction quality on held-out data.
+I built this project to see how well the specifications published for a car predict its city fuel consumption in L/100 km. It compares a compact numeric regression with a richer model that also uses vehicle make, class, fuel and transmission details, then measures prediction quality on held-out data.
 
 ## Dataset
 
-The dataset is the public [Fuel Consumption 2000–2022 CSV](https://daxg39y63pxwu.cloudfront.net/hands-on-labs/3270/fuel-consumption-prediction-machine-learning-project/datasets/Fuel_Consumption_2000-2022.csv), used in the ProjectPro fuel-consumption prediction hands-on project. It contains model year, make, model, vehicle class, engine size, cylinders, transmission code, fuel type, city fuel consumption, highway and combined consumption, combined mpg, and emissions. The analysis found 22,556 rows, zero missing cells, and one duplicate row. `MODEL` is excluded from predictors because of its high cardinality.
+The data is a public [Fuel Consumption 2000–2022 CSV](https://daxg39y63pxwu.cloudfront.net/hands-on-labs/3270/fuel-consumption-prediction-machine-learning-project/datasets/Fuel_Consumption_2000-2022.csv). It contains model year, make, model, vehicle class, engine size, cylinders, transmission code, fuel type, city fuel consumption, highway and combined consumption, combined mpg, and emissions. The analysis found 22,556 rows, zero missing cells, and one duplicate row. `MODEL` is excluded from predictors because of its high cardinality.
 
 ```mermaid
 flowchart LR
